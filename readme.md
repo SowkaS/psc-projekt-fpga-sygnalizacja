@@ -1,19 +1,19 @@
 
-# Project Title
+# Sygnalizacja Świetlna
 
 ## 1. Project Information
 
 | Parameter | Description |
 |---|---|
-| Author | First Name, Last Name |
+| Author | Sara Broszkiewicz |
 | University | AGH University of Krakow |
 | Course | Digital Systems Design |
 | Academic Year | 2026/2027 |
-| HDL | Verilog / SystemVerilog / VHDL |
-| Development Environment | AMD Vivado / Active-HDL / Other |
+| HDL | Verilog |
+| Development Environment | AMD Vivado / Active-HDL |
 | Hardware Platform | FPGA board name |
 | FPGA Device | FPGA device name |
-| Project Status | Planned / In Progress / Completed |
+| Project Status | Planned |
 
 ## 2. Project Overview
 
